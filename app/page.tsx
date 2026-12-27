@@ -25,6 +25,10 @@ import {
   ChartNoAxesColumn,
 } from "lucide-react";
 import { initial, types, valid, reasons, type Repo } from "./catalog";
+const siteRepo = "luissuarez-ctp/StarScope";
+const siteDescription = "发现热门 AI 工具，追踪每周增长，收藏常用项目。";
+const siteKeywords =
+  (siteRepo + " GitHub TypeScript AI 工具榜 本站源码 " + siteDescription).toLowerCase();
 const tabs = ["Star 最多", "Fork 最多", "增长最快", "最适合我", "最近更新"],
   icons = [Star, GitFork, TrendingUp, Sparkles, Clock3];
 const colors: Record<string, string> = {
@@ -133,6 +137,7 @@ export default function Home() {
       if (!Array.isArray(a) || a.length > 3000 || !a.every(valid))
         throw Error();
       const names = new Map(data.rows.map((x) => [x.n.toLowerCase(), x.n]));
+      names.set(siteRepo.toLowerCase(), siteRepo);
       const next = [
         ...new Set([
           ...saved,
@@ -168,7 +173,20 @@ export default function Home() {
     I(x);
     dialog.current?.showModal();
   }
-  const list = data.rows
+  const siteSaved = saved.includes(siteRepo);
+  const showSite =
+    (!only || siteSaved) &&
+    cat === "全部" &&
+    (!lang || lang === "TypeScript") &&
+    q
+      .trim()
+      .toLowerCase()
+      .split(/\s+/)
+      .every((word) => siteKeywords.includes(word));
+  const rankedRows = data.rows.filter(
+    (x) => x.n.toLowerCase() !== siteRepo.toLowerCase(),
+  );
+  const list = rankedRows
     .filter(
       (x) =>
         (!only || saved.includes(x.n)) &&
@@ -249,7 +267,7 @@ export default function Home() {
             <Layers />
             {only
               ? "本机收藏 " + saved.length + " 个项目"
-              : "收录 " + data.rows.length + " 个 GitHub 项目"}
+              : "收录 " + rankedRows.length + " 个 GitHub 项目"}
             <em />
             <RefreshCw />
             {data.date ? data.date.replaceAll("-", ".") + " 更新" : "同步中"}
@@ -367,6 +385,39 @@ export default function Home() {
             <span>{tab === 4 ? "推送日期" : "周增 Star"}</span>
             <span>收藏</span>
           </div>
+          {showSite && p === 0 && (
+            <div className="row entry site-pin">
+              <span>
+                <b>置顶</b>
+              </span>
+              <a
+                className="project"
+                href={"https://github.com/" + siteRepo}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={"在 GitHub 打开本站源码 " + siteRepo + "（新窗口）"}
+              >
+                <span className="avatar">
+                  <img src="/favicon.svg" alt="" />
+                </span>
+                <div>
+                  <strong>StarScope</strong>
+                  <small>{siteRepo.split("/")[0]}</small>
+                  <mark>本站源码</mark>
+                  <p>{siteDescription}</p>
+                </div>
+                <span className="repo-link">查看 GitHub 仓库</span>
+              </a>
+              <button
+                aria-label={siteSaved ? "取消收藏 StarScope" : "收藏 StarScope"}
+                aria-pressed={siteSaved}
+                className={siteSaved ? "blue" : ""}
+                onClick={() => save(siteRepo)}
+              >
+                <Bookmark fill={siteSaved ? "currentColor" : "none"} />
+              </button>
+            </div>
+          )}
           {list.slice(p * 15, p * 15 + 15).map((x, i) => {
             const [owner, title] = x.n.split("/"),
               rank = p * 15 + i + 1,
@@ -426,7 +477,7 @@ export default function Home() {
               </div>
             );
           })}
-          {!list.length && (
+          {!list.length && (!showSite || (!only && !q.trim() && !lang)) && (
             <div className="empty">
               {loading
                 ? loading
@@ -442,7 +493,9 @@ export default function Home() {
           )}
         </article>
         <footer>
-          共 {list.length} 个项目{" "}
+          {only
+            ? "共 " + (list.length + Number(showSite)) + " 个收藏项目"
+            : "共 " + list.length + " 个上榜项目"}{" "}
           <button onClick={() => info(null)}>数据与声明</button>
           <div />
           <button
@@ -571,6 +624,7 @@ export default function Home() {
               组查询。缺失或不完整时保留上次完整数据。列表数字经缩写，详情提供采集时的计数。周增只对比相隔
               6–8 天的两期记录。分类根据标签与关键词推断，可能有误。
             </p>
+            <p>StarScope 为本站置顶项目，不参与排名，也不计入上榜项目数。</p>
             <h3>项目权利与安全</h3>
             <p>
               项目及商标归相应权利人所有。本站仅提供索引和链接，不托管第三方代码。公开可见不代表可以自由复制、修改或商用。以原仓库最新许可为准。排名不保证质量、适用性或安全性。

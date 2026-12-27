@@ -725,3 +725,57 @@ h3 {
     font-size: 12px;
   }
 }
+
+.site-pin {
+  background: linear-gradient(105deg, #edf2ff, #f8faff);
+  box-shadow: inset 3px 0 var(--blue);
+}
+.site-pin:hover {
+  background: #eef3ff;
+}
+.site-pin > span b {
+  font-size: 14px;
+  color: #354dc3;
+}
+.site-pin .project {
+  display: flex;
+  align-items: center;
+  grid-column: 2 / 7;
+  background: transparent;
+  border-radius: 0;
+  padding: 10px 0;
+  color: inherit;
+}
+.site-pin .repo-link {
+  flex: none;
+  margin-left: auto;
+  margin-right: 12px;
+  color: #344abd;
+  font-size: 14px;
+  font-weight: 600;
+}
+.site-pin .project:hover .repo-link {
+  text-decoration: underline;
+}
+.site-pin mark {
+  color: #3149c3;
+  background: #dfe6ff;
+}
+@media (max-width: 760px) {
+  .site-pin > span:first-child {
+    width: 28px;
+    line-height: 22px;
+  }
+  .site-pin .project {
+    width: calc(100% - 68px);
+    padding: 0;
+    align-items: start;
+    display: grid;
+    grid-template-columns: 32px minmax(0, 1fr);
+    gap: 6px 10px;
+  }
+  .site-pin .repo-link {
+    grid-column: 2;
+    margin: 0;
+  }
+}
