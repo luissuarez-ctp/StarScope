@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 226">
+<defs>
+<linearGradient id="sphere" x2=".7" y2="1"><stop stop-color="#bcd7ff"/><stop offset=".46" stop-color="#749bff"/><stop offset="1" stop-color="#293de6"/></linearGradient>
+<linearGradient id="gold" x2=".4" y2="1"><stop stop-color="#fff4a7"/><stop offset=".5" stop-color="#ffdb52"/><stop offset="1" stop-color="#ffac21"/></linearGradient>
+<radialGradient id="ball" cx=".3" cy=".2" r=".8"><stop stop-color="white"/><stop offset=".4" stop-color="#8ab0ff"/><stop offset="1" stop-color="#3345e9"/></radialGradient>
+<path id="star" d="M0 -51Q6 -51 9 -41L18 -20L43 -17Q56 -15 48 -5L29 14L33 39Q34 51 23 46L0 34L-23 46Q-34 51 -33 39L-29 14L-48 -5Q-56 -15 -43 -17L-18 -20L-9 -41Q-6 -51 0 -51"/>
+<path id="spark" d="M0 -13Q1 -1 11 0Q1 1 0 13Q-1 1 -11 0Q-1 -1 0 -13"/>
+</defs>
+<g transform="translate(236 113) rotate(-17)">
+<g fill="none" stroke="#97adfc"><ellipse rx="207" ry="56" stroke-dasharray="3 5"/><ellipse rx="171" ry="43" stroke-width="1.4"/><ellipse rx="136" ry="102" stroke="#bfceff" transform="rotate(45)"/></g>
+<circle r="83" fill="url(#sphere)"/>
+<g stroke="white" opacity=".32" fill="none" transform="rotate(42)">
+<ellipse rx="32" ry="83"/><ellipse rx="61" ry="83"/><ellipse rx="77" ry="83"/><ellipse rx="83" ry="18"/><path d="M-78 -27Q0 5 78 -27M-63 -54Q0 -26 63 -54M-39 -73Q0 -53 39 -73M-78 27Q0 66 78 27M-63 54Q0 87 63 54"/></g>
+<path d="M-171 0a171 43 0 0 0 342 0" stroke="#eff6ff" stroke-width="3" fill="none"/>
+<circle cx="-125" cy="29" r="11" fill="url(#ball)"/><circle cx="143" cy="-24" r="7" fill="url(#ball)"/>
+<g transform="translate(2 -7) rotate(30)"><use href="#star" x="4" y="9" fill="#b86413"/><use href="#star" x="2" y="5" fill="#f88f12"/><use href="#star" fill="url(#gold)" stroke="#fff4b0" stroke-width="2"/></g></g>
+<g fill="#5265ff"><use href="#spark" x="97" y="64"/><use href="#spark" x="352" y="163"/><use href="#spark" transform="translate(406 124) scale(.58)"/></g>
+<use href="#spark" x="346" y="31" fill="#ffb516"/><use href="#spark" x="141" y="185" fill="#ffa71c"/>
+</svg>

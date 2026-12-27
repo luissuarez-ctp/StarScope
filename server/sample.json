@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-27",
+  "sources": 8,
+  "rows": [
+    {
+      "n": "ollama/ollama",
+      "c": "本地模型",
+      "d": "在本地运行和管理大语言模型，提供脚本可调用的接口。",
+      "l": "Go",
+      "a": 191540,
+      "b": 19917,
+      "t": "deepseek gemma glm go golang gpt-oss llama llm llms minimax mistral muse",
+      "u": "2026-12-27T04:28:59Z"
+    },
+    {
+      "n": "langgenius/dify",
+      "c": "智能体",
+      "d": "可视化搭建 AI 应用、知识库和多步骤工作流。",
+      "l": "Python",
+      "a": 163778,
+      "b": 25995,
+      "t": "agent agentic-ai agentic-framework agentic-workflow ai automation claude deepseek genai gpt llm low-code",
+      "u": "2026-12-27T04:28:14Z"
+    },
+    {
+      "n": "open-webui/open-webui",
+      "c": "本地模型",
+      "d": "为本地和云端模型提供统一的聊天与文档问答界面。",
+      "l": "Svelte",
+      "a": 162206,
+      "b": 23484,
+      "t": "ai llm llm-ui llm-webui llms mcp ollama ollama-webui open-webui openai openapi rag",
+      "u": "2026-12-25T03:42:03Z"
+    },
+    {
+      "n": "langchain-ai/langchain",
+      "c": "开发框架",
+      "d": "组合模型、检索与外部工具，开发智能体应用。",
+      "l": "Python",
+      "a": 151224,
+      "b": 25401,
+      "t": "agents ai ai-agents anthropic chatgpt deepagents enterprise framework gemini generative-ai langchain langgraph",
+      "u": "2026-12-27T00:06:30Z"
+    },
+    {
+      "n": "huggingface/transformers",
+      "c": "开发框架",
+      "d": "加载、训练和使用文本、图像及语音预训练模型。",
+      "l": "Python",
+      "a": 170375,
+      "b": 35619,
+      "t": "audio deep-learning deepseek gemma glm hacktoberfest llm machine-learning model-hub natural-language-processing nlp pretrained-models",
+      "u": "2026-12-26T22:49:47Z"
+    },
+    {
+      "n": "infiniflow/ragflow",
+      "c": "知识管理",
+      "d": "解析复杂文档并结合检索生成带出处的回答。",
+      "l": "Go",
+      "a": 95929,
+      "b": 11742,
+      "t": "agent-harness agent-native-database agentic-ai agentic-retrieval agentic-search ai ai-agents context-engine context-engineering context-management harness-engineering knowledge-compilation",
+      "u": "2026-12-26T14:23:24Z"
+    },
+    {
+      "n": "Mintplex-Labs/anything-llm",
+      "c": "知识管理",
+      "d": "将本地文档和网页整理为可对话的个人知识库。",
+      "l": "JavaScript",
+      "a": 69670,
+      "b": 7945,
+      "t": "agent-computer agent-harness agent-orchestration agentic-ai agentic-workflow ai-agents computer-use hermes-agent llm local-ai localai multimodal",
+      "u": "2026-12-24T05:06:15Z"
+    },
+    {
+      "n": "khoj-ai/khoj",
+      "c": "知识管理",
+      "d": "搜索个人笔记和文档，跨来源整理研究材料。",
+      "l": "Python",
+      "a": 38550,
+      "b": 2608,
+      "t": "agent ai assistant chat chatgpt emacs image-generation llm obsidian obsidian-md offline-llm productivity",
+      "u": "2026-12-20T06:51:54Z"
+    },
+    {
+      "n": "browser-use/browser-use",
+      "c": "自动化",
+      "d": "让智能体操作浏览器，执行检索、导航与信息整理任务。",
+      "l": "Python",
+      "a": 124447,
+      "b": 13991,
+      "t": "ai-agents ai-tools browser-agent browser-automation browser-infrastructure browser-use cdp cloud-browser computer-use headless-browser llm mcp",
+      "u": "2026-12-26T16:58:17Z"
+    },
+    {
+      "n": "run-llama/llama_index",
+      "c": "开发框架",
+      "d": "为文档检索、知识库和智能体构建数据接口。",
+      "l": "Python",
+      "a": 53405,
+      "b": 8938,
+      "t": "agents application data fine-tuning framework llamaindex llm multi-agents rag vector-database",
+      "u": "2026-12-22T22:04:05Z"
+    },
+    {
+      "n": "PaddlePaddle/PaddleOCR",
+      "c": "科研文档",
+      "d": "识别扫描件、表格和多语言文本并提取结构化数据。",
+      "l": "Python",
+      "a": 95033,
+      "b": 11850,
+      "t": "ai4science chineseocr document-parsing document-translation kie ocr paddleocr-vl pdf-extractor-rag pdf-parser pdf2markdown pp-ocr pp-structure",
+      "u": "2026-12-03T07:14:18Z"
+    },
+    {
+      "n": "vllm-project/vllm",
+      "c": "本地模型",
+      "d": "为大语言模型部署高吞吐量推理服务。",
+      "l": "Python",
+      "a": 99672,
+      "b": 26873,
+      "t": "amd blackwell cuda deepseek deepseek-v3 gpt gpt-oss inference kimi llama llm llm-serving",
+      "u": "2026-12-27T03:55:16Z"
+    },
+    {
+      "n": "f/prompts.chat",
+      "c": "知识管理",
+      "d": "浏览和整理适用于不同任务的提示词模板。",
+      "l": "MDX",
+      "a": 181623,
+      "b": 22958,
+      "t": "ai artificial-intelligence awesome-list chatgpt chatgpt-prompts claude gemini gpt gpt-4 llm machine-learning nextjs",
+      "u": "2026-12-24T07:09:33Z"
+    }
+  ],
+  "sample": true
+}

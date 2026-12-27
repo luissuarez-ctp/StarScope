@@ -1,0 +1,103 @@
+{
+  "openclaw/openclaw": [
+    "智能体",
+    "可接入聊天应用的个人 AI 助手，跨应用执行日常任务。"
+  ],
+  "ollama/ollama": [
+    "本地模型",
+    "在本地运行和管理大语言模型，提供脚本可调用的接口。"
+  ],
+  "n8n-io/n8n": ["自动化", "用可视化工作流串联 AI、邮件、数据库和常用应用。"],
+  "langgenius/dify": ["智能体", "可视化搭建 AI 应用、知识库和多步骤工作流。"],
+  "open-webui/open-webui": [
+    "本地模型",
+    "为本地和云端模型提供统一的聊天与文档问答界面。"
+  ],
+  "langchain-ai/langchain": [
+    "开发框架",
+    "组合模型、检索与外部工具，开发智能体应用。"
+  ],
+  "huggingface/transformers": [
+    "开发框架",
+    "加载、训练和使用文本、图像及语音预训练模型。"
+  ],
+  "ggml-org/llama.cpp": [
+    "本地模型",
+    "用 C/C++ 在多种硬件上高效运行大语言模型。"
+  ],
+  "comfyanonymous/comfyui": [
+    "图像影音",
+    "用节点编排图像生成、编辑和视频处理流程。"
+  ],
+  "automatic1111/stable-diffusion-webui": [
+    "图像影音",
+    "通过网页界面生成图像、局部重绘和调整画面。"
+  ],
+  "openai/whisper": ["图像影音", "将多语言录音转为文字，适合会议和访谈整理。"],
+  "openai/codex": [
+    "编程助手",
+    "在终端阅读项目、编写脚本、修改代码并运行测试。"
+  ],
+  "anthropics/claude-code": [
+    "编程助手",
+    "在终端理解代码库、排查问题并执行开发任务。"
+  ],
+  "google-gemini/gemini-cli": [
+    "编程助手",
+    "在命令行调用 Gemini 处理代码、文件和开发任务。"
+  ],
+  "infiniflow/ragflow": [
+    "知识管理",
+    "解析复杂文档并结合检索生成带出处的回答。"
+  ],
+  "mintplex-labs/anything-llm": [
+    "知识管理",
+    "将本地文档和网页整理为可对话的个人知识库。"
+  ],
+  "opendatalab/mineru": [
+    "科研文档",
+    "将论文 PDF 中的公式、表格与正文提取为 Markdown。"
+  ],
+  "docling-project/docling": [
+    "科研文档",
+    "批量解析 PDF、Word 和演示文稿，保留表格及版面结构。"
+  ],
+  "khoj-ai/khoj": ["知识管理", "搜索个人笔记和文档，跨来源整理研究材料。"],
+  "binary-husky/gpt_academic": [
+    "科研文档",
+    "辅助论文翻译、LaTeX 润色与代码解读。"
+  ],
+  "byaidu/pdfmathtranslate": [
+    "科研文档",
+    "翻译外文 PDF 论文，同时保留公式、图表和排版。"
+  ],
+  "microsoft/markitdown": [
+    "科研文档",
+    "将 Office、PDF 等文件转换为方便模型读取的 Markdown。"
+  ],
+  "browser-use/browser-use": [
+    "自动化",
+    "让智能体操作浏览器，执行检索、导航与信息整理任务。"
+  ],
+  "aider-ai/aider": [
+    "编程助手",
+    "在终端与模型协作修改代码，结合 Git 管理变更。"
+  ],
+  "cline/cline": ["编程助手", "在编辑器中规划任务、修改文件并运行终端命令。"],
+  "run-llama/llama_index": [
+    "开发框架",
+    "为文档检索、知识库和智能体构建数据接口。"
+  ],
+  "flowiseai/flowise": ["自动化", "拖放节点搭建模型调用、问答和智能体流程。"],
+  "microsoft/autogen": ["智能体", "搭建可协作的多智能体系统，编排复杂任务。"],
+  "paddlepaddle/paddleocr": [
+    "科研文档",
+    "识别扫描件、表格和多语言文本并提取结构化数据。"
+  ],
+  "sinaptik-ai/pandas-ai": [
+    "科研文档",
+    "用自然语言查询表格数据，辅助 Python 数据分析与绘图。"
+  ],
+  "vllm-project/vllm": ["本地模型", "为大语言模型部署高吞吐量推理服务。"],
+  "f/prompts.chat": ["知识管理", "浏览和整理适用于不同任务的提示词模板。"]
+}
